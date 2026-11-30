@@ -1,1 +1,1 @@
-export function generateCave(seed:number){let s=seed>>>0;const rnd=()=>((s=(s*1664525+1013904223)>>>0)/4294967296);const cells:number[][]=[];for(let y=0;y<24;y++){cells.push([]);for(let x=0;x<32;x++){cells[y].push(rnd()<0.32?1:0)}}return {width:32,height:24,cells}}
+export function generateCave(seed:number){let s=seed>>>0;const rnd=()=>((s=(s*1664525+1013904223)>>>0)/4294967296);const cells:number[][]=[];for(let y=0;y<24;y++){const row:number[]=[];for(let x=0;x<32;x++){row.push(rnd()<0.32?1:0)}cells.push(row)}return {width:32,height:24,cells}}
