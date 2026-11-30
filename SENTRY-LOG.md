@@ -1,0 +1,1 @@
+- 2026-11-30 10:42 Step 1 done: Created emberdrift/ project folder, initialized npm package, installed typescript/vite/vitest as dev deps, set test script to "vitest run". npm test runs vitest but exits 1 with "No test files found" — expected at this stage since the first test file is added in step 3.
