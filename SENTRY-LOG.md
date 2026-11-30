@@ -2,3 +2,4 @@
 - 2026-11-30 10:42 Step 2 done: Step 2 done: installed @types/node, ran tsc --init, set type=module and dev/build/preview scripts. tsconfig.json created with include=["src","test"]; tsc --noEmit currently reports "No inputs found" only because src/ and test/ are empty (files arrive in step 3). package.json verified.
 - 2026-11-30 10:43 Step 3 done: Step 3 done: created src/core/game.ts with createGame(seed) and test/game.test.ts verifying seeded creation; npm test passes (1/1).
 - 2026-11-30 10:43 Step 4 done: Step 4 done: appended step() to src/core/game.ts and added a step test; fixed duplicate imports in test/game.test.ts by consolidating into one import block. npm test passes (2/2).
+- 2026-11-30 10:43 Step 5 done: Step 5 done: added src/core/cave.ts with deterministic seeded generateCave (32x24 grid, 32% wall density) and test/cave.test.ts verifying determinism. npm test passes (3/3).
