@@ -3,3 +3,4 @@
 - 2026-11-30 10:43 Step 3 done: Step 3 done: created src/core/game.ts with createGame(seed) and test/game.test.ts verifying seeded creation; npm test passes (1/1).
 - 2026-11-30 10:43 Step 4 done: Step 4 done: appended step() to src/core/game.ts and added a step test; fixed duplicate imports in test/game.test.ts by consolidating into one import block. npm test passes (2/2).
 - 2026-11-30 10:43 Step 5 done: Step 5 done: added src/core/cave.ts with deterministic seeded generateCave (32x24 grid, 32% wall density) and test/cave.test.ts verifying determinism. npm test passes (3/3).
+- 2026-11-30 10:44 Step 6 done: Step 6 done: added src/core/light.ts with lightRadius(g) (2.5 + energy/18) and visibleCells(cave,g) (cells within radius), plus test/light.test.ts verifying nearby cells are revealed. npm test passes (4/4 across 3 files).

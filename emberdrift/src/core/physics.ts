@@ -1,0 +1,1 @@
+export function applyInput(g:any,input:{x:number,y:number,light:boolean},dt:number){const ax=input.x*14,ay=input.y*14;g.spark.vx+=ax*dt;g.spark.vy+=ay*dt;g.spark.vx*=0.92;g.spark.vy*=0.92;g.spark.x+=g.spark.vx*dt;g.spark.y+=g.spark.vy*dt;g.spark.energy=Math.max(0,g.spark.energy-(input.light?4:1.5)*dt);g.state=g.spark.energy<=0?"lost":g.state;return g}
