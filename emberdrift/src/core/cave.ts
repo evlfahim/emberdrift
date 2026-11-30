@@ -1,1 +1,3 @@
 export function generateCave(seed:number){let s=seed>>>0;const rnd=()=>((s=(s*1664525+1013904223)>>>0)/4294967296);const cells:number[][]=[];for(let y=0;y<24;y++){const row:number[]=[];for(let x=0;x<32;x++){row.push(rnd()<0.32?1:0)}cells.push(row)}return {width:32,height:24,cells}}
+export function isWall(cave:any,x:number,y:number){if(x<0||y<0||x>=cave.width||y>=cave.height)return true;return cave.cells[y]?.[x]===1}
+export function findClearCell(cave:any,preferX?:number,preferY?:number){const px=preferX??1,py=preferY??Math.floor(cave.height/2);for(let r=0;r<Math.max(cave.width,cave.height);r++){for(let dy=-r;dy<=r;dy++)for(let dx=-r;dx<=r;dx++){const x=px+dx,y=py+dy;if(x>=0&&y>=0&&x<cave.width&&y<cave.height&&!isWall(cave,x,y))return {x,y}}}return {x:1,y:1}}
