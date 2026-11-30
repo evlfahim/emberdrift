@@ -1,1 +1,8 @@
-html,body{margin:0;height:100%;background:#07080d;color:#f5e7c8;font-family:system-ui}canvas{display:block;width:100vw;height:100vh;image-rendering:pixelated}
+html,body{margin:0;height:100%;background:#07080d;color:#f5e7c8;font-family:system-ui}
+canvas{display:block;width:100vw;height:100vh;image-rendering:pixelated}
+#hud{position:fixed;top:8px;left:8px;display:flex;flex-direction:column;gap:6px;pointer-events:none}
+#status{font-size:14px;background:rgba(7,8,13,.7);padding:6px 10px;border-radius:6px;border:1px solid #2a2418}
+#help{font-size:12px;opacity:.75;background:rgba(7,8,13,.6);padding:4px 8px;border-radius:6px}
+#buttons{display:flex;gap:6px;pointer-events:auto}
+button{background:#1a1f2e;color:#f5e7c8;border:1px solid #3a3324;border-radius:6px;padding:6px 12px;font-size:13px;cursor:pointer}
+button:hover{background:#252b3d}
