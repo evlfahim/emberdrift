@@ -1,8 +1,14 @@
-html,body{margin:0;height:100%;background:#07080d;color:#f5e7c8;font-family:system-ui}
+html,body{margin:0;height:100%;background:#07080d;color:#f5e7c8;font-family:system-ui;overflow:hidden;touch-action:none}
 canvas{display:block;width:100vw;height:100vh;image-rendering:pixelated}
-#hud{position:fixed;top:8px;left:8px;display:flex;flex-direction:column;gap:6px;pointer-events:none}
+#hud{position:fixed;top:8px;left:8px;display:flex;flex-direction:column;gap:6px;pointer-events:none;z-index:5}
 #status{font-size:14px;background:rgba(7,8,13,.7);padding:6px 10px;border-radius:6px;border:1px solid #2a2418}
 #help{font-size:12px;opacity:.75;background:rgba(7,8,13,.6);padding:4px 8px;border-radius:6px}
 #buttons{display:flex;gap:6px;pointer-events:auto}
 button{background:#1a1f2e;color:#f5e7c8;border:1px solid #3a3324;border-radius:6px;padding:6px 12px;font-size:13px;cursor:pointer}
 button:hover{background:#252b3d}
+#touch{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:flex-end;padding:16px;pointer-events:none;z-index:6}
+#joy{width:120px;height:120px;border-radius:50%;background:rgba(26,31,46,.55);border:2px solid #3a3324;pointer-events:auto;position:relative;touch-action:none}
+#joy-knob{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:#ffd27a;opacity:.85}
+#btn-light{width:88px;height:88px;border-radius:50%;font-size:15px;font-weight:700;letter-spacing:1px;pointer-events:auto;background:#2a2418;border:2px solid #ffd27a;color:#ffd27a}
+#btn-light.off{background:#1a1f2e;border-color:#3a3324;color:#8a7a55}
+@media (hover:hover) and (pointer:fine){#touch{display:none}}

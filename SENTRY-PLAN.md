@@ -41,4 +41,4 @@ Keep packages/core pure TypeScript (no DOM/canvas): export createGame(seed), ste
 - [x] 12. Add wall collision and cave bounds clamping in applyInput, and start the spark in a clear cell.
 - [x] 13. Unify state handling: set playing/won/lost in the core, remove or wire the dead step(), and render exit/motes/gloom.
 - [x] 14. Add pause/reset/export of seed and result, plus seed validation and on-screen controls/help.
-- [ ] 15. Add touch/pointer controls and render exit/motes/gloom clearly on canvas.
+- [x] 15. Add touch/pointer controls and render exit/motes/gloom clearly on canvas.

@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open the printed local URL. Controls: WASD/arrows move, hold Space to dim light, P pause, R reset, E export result (seed/state/motes/time/energy). Seed via ?seed=123 (invalid seeds fall back safely). On-screen Pause/Reset/Export buttons and help line included.
+Open the printed local URL. Controls: WASD/arrows move, hold Space to dim light, P pause, R reset, E export result (seed/state/motes/time/energy). Seed via ?seed=123 (invalid seeds fall back safely). On-screen Pause/Reset/Export buttons and help line included. Touch devices get a virtual joystick and a LIGHT toggle button (shown automatically on coarse pointers). Exit renders as a glowing teal diamond, motes as cyan orbs, gloom zones as purple-tinted cells with a "~" marker.
 
 ## Test/build
 
